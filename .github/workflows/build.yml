@@ -1,0 +1,17 @@
+name: Build Test
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Print message
+        run: echo "正常构建：由推送 main 触发"
