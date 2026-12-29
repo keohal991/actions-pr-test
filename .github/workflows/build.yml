@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -14,4 +17,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Print message
-        run: echo "正常构建：由推送 main 触发"
+        run: echo "测试：这是 fork PR 里的代码在运行"
